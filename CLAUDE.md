@@ -106,3 +106,12 @@ skills/                 → AI agent skill definitions
 
 - Docs: https://hyperframes.heygen.com/introduction
 - Catalog (50+ blocks): https://hyperframes.heygen.com/catalog/blocks/data-chart
+
+## Voice & Transcripts (VoiceStudio)
+
+For any voiceover, speech-to-text or transcript, always use the local `voicestudio` CLI (`~/.local/bin/voicestudio`, backend at http://127.0.0.1:3900). Do not use other TTS or transcription tools unless asked.
+
+- Check it is running: `voicestudio status`
+- Voiceover: `voicestudio speak` with a saved voice (list with `voicestudio voices`)
+- Transcript / caption timings: `voicestudio transcribe <audio> --format verbose_json` (use `srt`/`vtt` when needed)
+- Run `voicestudio help <command>` for flags before first use.

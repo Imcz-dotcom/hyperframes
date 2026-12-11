@@ -106,5 +106,10 @@
   },
   "engines": {
     "bun": "1.4.4"
-  }
+  },
+  "trustedDependencies": [
+    "@google/genai",
+    "onnxruntime-node",
+    "protobufjs"
+  ]
 }
